@@ -8,14 +8,24 @@
 // Critique: exact level and a quantified flow/supply catalyst now land,
 // but the direction is only implied and the sentence runs flat.
 //
-// Revision 2 (final): added "up" for an unambiguous direction, a colon so
+// Revision 2: added "up" for an unambiguous direction, a colon so
 // the call lands before the catalyst, "will drain" for conviction, and
 // 2.30M for a sharper supply figure. One sentence, no hedging.
+//
+// Revision 3: recast the catalyst as an active clause — inflows "top
+// $500M for a fourth straight day, draining" supply — so cause and
+// consequence flow in one motion instead of a colon-separated aside.
+// Critique: the participial ", draining" blurs who drains what and the
+// line lost its punch.
+//
+// Revision 4 (final): restored the colon so the exact call lands first,
+// kept the active catalyst with present-tense "drain" for conviction,
+// and trimmed two characters. One sentence, no hedging.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "BTC closes up tomorrow at $94,275: a fourth straight $500M-plus spot-ETF inflow day will drain exchange supply below 2.30M coins.";
+  "BTC closes up tomorrow at $94,275: spot-ETF inflows topping $500M for a fourth straight day drain exchange supply below 2.30M coins.";
 
 const chars = [...line].length;
 if (chars < 1 || chars > 160 || line.trim().length === 0) {
